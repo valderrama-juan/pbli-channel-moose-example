@@ -1,0 +1,7 @@
+# PbLi Channel Multiphysics Examples
+
+Multiphysics examples of PbLi channels in RAFM steel, built with MOOSE-based tools. Each case has its own folder under `cases/`.
+
+## Cases
+
+- [`pbli_rafm_two_channel`](cases/pbli_rafm_two_channel/README.md): two PbLi channels in a RAFM steel pipe, with a 14.1 MeV neutron source on one side. Includes a Cardinal neutronics model and an OpenMC–Cardinal benchmark.
