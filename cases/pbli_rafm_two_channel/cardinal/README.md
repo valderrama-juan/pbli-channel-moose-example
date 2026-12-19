@@ -1,6 +1,6 @@
 # Cardinal pipe case
 
-Run the steps below from `multiphysics_coupling_example/cardinal/`. Make
+Run the steps below from `cases/pbli_rafm_two_channel/cardinal/`. Make
 `cardinal-opt` available on your PATH (or substitute its full path). Use a
 Python environment with the OpenMC package for the XML export, and set
 `OPENMC_CROSS_SECTIONS` to the absolute path of your neutron data XML before
