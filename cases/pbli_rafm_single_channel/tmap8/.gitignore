@@ -1,0 +1,12 @@
+# Generated TMAP8 outputs
+*.e
+*.log
+*.csv
+
+# Preserve curated scalar reference results
+!reference_results/*.csv
+
+# Temporary and generated files
+.jitcache/
+*.save
+*~
