@@ -19,6 +19,8 @@ equilibrium, Sieverts' law, and flux conservation are assumed
 at the PbLi–RAFM interface. The outer RAFM boundary is treated
 as a perfect sink.
 
+![Cross-section of the PbLi channel surrounded by RAFM steel](plots/problem_setup.png)
+
 ## Material properties
 
 Diffusivities and solubilities are implemented as
@@ -52,6 +54,18 @@ The Exodus output can be visualized in ParaView. The CSV output
 contains material properties, interface concentrations, inventories,
 and generation and permeation rates. Integrated quantities are
 reported per unit out-of-plane channel length.
+
+## Results
+
+Steady-state tritium concentration at 600 K:
+
+![Steady-state tritium concentration distribution](plots/steady_state_600K.png)
+
+The concentration profile along the horizontal centerline shows the
+concentration discontinuities at the PbLi–RAFM interfaces and the
+zero-concentration condition at the outer steel boundaries.
+
+![Horizontal centerline concentration profile](plots/steady_state_600K_centerline.png)
 
 ## Verification
 
