@@ -18,7 +18,12 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--dimension", type=int, choices=(2, 3),
                     default=2)
+    parser.add_argument("--axial-elements", type=int, default=10,
+                        help="Number of axial elements in 3D")
     args = parser.parse_args()
+
+    if args.axial_elements <= 0:
+        parser.error("Number of axial elements must be positive")
 
     h = args.cell_size
 
@@ -63,6 +68,9 @@ def main():
 
     parameters["nx"] = round(parameters["pipe_width"] / h)
     parameters["nz"] = round(parameters["pipe_height"] / h)
+
+    if args.dimension == 3:
+        parameters["ny"] = args.axial_elements
 
     lines = [
         "# Generated from mesh_generation/pipe_geometry_info.json",
