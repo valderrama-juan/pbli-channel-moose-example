@@ -16,3 +16,4 @@ Each neutron has an energy of 14.1 MeV and travels along −x toward the pipe.
 - [mesh_generation](mesh_generation/README.md) builds the pipe / channel meshes from geometry JSON.
 - [cardinal](cardinal/README.md) runs neutron transport and heating / tritium tallies.
 - [openmc_cardinal_benchmark](openmc_cardinal_benchmark/README.md) compares OpenMC and Cardinal neutronics results.
+- [tmap8](tmap8/README.md) models tritium transport in the PbLi channels and RAFM structure.
